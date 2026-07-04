@@ -1,0 +1,6 @@
+{
+  "name": "Gombe360",
+  "description": "A modern, professional local marketplace and business discovery platform for Gombe State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
